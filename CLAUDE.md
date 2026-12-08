@@ -47,6 +47,34 @@ HR operations for the owner's own company. **Main focus: attendance and hours be
 4. **Comms & scheduling** — draft emails (Gmail), calendar (Google Calendar), meeting
    notes (Fireflies). Keep payroll deadlines on the calendar.
 
+### Payroll calendar (2026–27 Morse contract)
+Biweekly periods, Monday–Sunday. Timecards are due by **5pm CT on the cutoff day**. Payroll
+is run in Square by Wednesday, and payday is Friday unless noted.
+
+| # | Pay period | Timecard cutoff (5pm CT) | Payday |
+|---|---|---|---|
+| 1 | Nov 30 – Dec 13 | Mon Dec 14 | Fri Dec 18 |
+| 2 | Dec 14 – Dec 27 | Mon Dec 28 | Mon Jan 4 (holiday move) |
+| 3 | Dec 28 – Jan 10 | Mon Jan 11 | Fri Jan 15 |
+| 4 | Jan 11 – Jan 24 | Mon Jan 25 | Fri Jan 29 |
+| 5 | Jan 25 – Feb 7 | Mon Feb 8 | Fri Feb 12 |
+| 6 | Feb 8 – Feb 21 | Mon Feb 22 | Fri Feb 26 |
+| 7 | Feb 22 – Mar 7 | Mon Mar 8 | Fri Mar 12 |
+| 8 | Mar 8 – Mar 21 | Mon Mar 22 | Fri Mar 26 |
+| 9 | Mar 22 – Apr 4 | Mon Apr 5 | Fri Apr 9 |
+| 10 | Apr 5 – Apr 18 | Mon Apr 19 | Fri Apr 23 |
+| 11 | Apr 19 – May 2 | Mon May 3 | Fri May 7 |
+| 12 | May 3 – May 16 | Mon May 17 | Fri May 21 |
+| 13 | May 17 – May 30 | Tue Jun 1 (Memorial Day) | Fri Jun 4 |
+| 14 | May 31 – Jun 13 | Mon Jun 14 | Thu Jun 17 (Juneteenth) |
+| 15 | Jun 14 – Jun 27 | Mon Jun 28 | Fri Jul 2, only if work runs past Jun 13 (the contract ends Jun 11) |
+
+### Scheduled tasks (run in the original setup conversation; don't archive it)
+- **Morse clock-in reminder**: weekdays at 12:39pm CT. Automatically emails any expected
+  chef with no clock-in. The email gives the current period's cutoff.
+- **Morse payroll cutoff audit**: 9:36am CT on each cutoff day. Emails Sean only: every
+  class day in the period, with each chef's Square hours, missing shifts and open timecards.
+
 ### Morse Ops Hub (source of truth for the schedule)
 - Claude artifact "Morse Ops Hub". It holds the lessons (date and which chefs are on),
   each chef's monthly availability (off/partial), and the planned shift times.
@@ -96,9 +124,7 @@ HR operations for the owner's own company. **Main focus: attendance and hours be
 - **Google Drive** — HR documents and records.
 
 ## Open questions (to ask in future sessions)
-- [ ] Pay schedule (weekly/biweekly/semi-monthly) and usual payroll day?
 - [ ] What counts as "turning in hours": closed Square timecards, or a separate timesheet?
-- [ ] Payroll day/cutoff (reminders currently ask for a reply within 24 hours).
 - [ ] Why does Esmy have zero Square clock-ins? (App setup? Possibly needs a call.)
 - [ ] How should Kenton Clayton's hours be tracked (no Square shifts)?
 - [ ] How are contractors paid (hourly, per project, retainer) and through what tool?
