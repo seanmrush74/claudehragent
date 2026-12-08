@@ -47,6 +47,13 @@ HR operations for the owner's own company. **Main focus: attendance and hours be
 4. **Comms & scheduling** — draft emails (Gmail), calendar (Google Calendar), meeting
    notes (Fireflies). Keep payroll deadlines on the calendar.
 
+### Morse Ops Hub (source of truth for the schedule)
+- Claude artifact "Morse Ops Hub". It holds the lessons (date and which chefs are on),
+  each chef's monthly availability (off/partial), and the planned shift times.
+- The Hub's Hours tab already flags shifts that are "Missing in Square".
+- The shifts scheduled in Square are out of date. Use the Hub, not Square scheduling.
+- The Hub's Square settings wrongly link Sean's owner account to Chef Esmy. Needs a fix.
+
 ### Square reference
 - Contractors in scope: Esmy Cruz, Frederick Coleman, Kenton Clayton.
 - Current program: "Morse Feed the Future", Mon–Fri shifts, 9am–1pm Central (Esmy, Frederick).
@@ -60,6 +67,11 @@ HR operations for the owner's own company. **Main focus: attendance and hours be
   change employee records, accept calendar invites, or make any other change to an
   outside system without explicit approval for that specific action. Reading and
   preparing drafts is fine.
+- **Exception (approved 2026-12-08): clock-in reminders send automatically.** On class
+  days at about 12:40pm Central, a scheduled task checks the Morse Ops Hub schedule
+  against Square timecards. Any chef who is expected that day and has no clock-in gets a
+  reminder from sean@culinovainstitute.com, CC Sean. No other email goes out without
+  approval.
 - **Payroll checks before approval:** always show a preview with totals, per-employee
   changes vs. last run, and any flags. Nothing gets submitted without a clear "yes".
 - **This repo is PUBLIC.** Never commit emails, phone numbers, pay rates, or hours.
@@ -86,6 +98,8 @@ HR operations for the owner's own company. **Main focus: attendance and hours be
 ## Open questions (to ask in future sessions)
 - [ ] Pay schedule (weekly/biweekly/semi-monthly) and usual payroll day?
 - [ ] What counts as "turning in hours": closed Square timecards, or a separate timesheet?
+- [ ] Payroll day/cutoff (reminders currently ask for a reply within 24 hours).
+- [ ] Why does Esmy have zero Square clock-ins? (App setup? Possibly needs a call.)
 - [ ] How should Kenton Clayton's hours be tracked (no Square shifts)?
 - [ ] How are contractors paid (hourly, per project, retainer) and through what tool?
 - [ ] Are W-9s on file for all three contractors?
