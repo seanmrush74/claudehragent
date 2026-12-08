@@ -1,0 +1,130 @@
+date,day,phase,phase_week,day_type,focus,milestone,esmy_on,coleman_on,five_hour_day,esmy_hours,coleman_hours
+2026-12-04,Fri,Smoothie + Cookie Bags,,Orientation,"Orientation, getting to know students, team exercises",Program starts,1,1,,6.5,6.5
+2026-12-06,Sun,Smoothie + Cookie Bags,,Training,Chef Esmy training (Sunday),,1,0,,1,0
+2026-12-07,Mon,Smoothie + Cookie Bags,,Cook,Food safety and first smoothie,First cooking day,1,1,,6.5,6.5
+2026-12-08,Tue,Smoothie + Cookie Bags,,Cook,Smoothie Lab,,1,1,,6.5,6.5
+2026-12-09,Wed,Smoothie + Cookie Bags,,Teacher-led,Cookie business plan,,0,0,,0,0
+2026-12-10,Thu,Smoothie + Cookie Bags,,Cook,Cookie science lab and trials,,1,1,,6.5,6.5
+2026-12-11,Fri,Smoothie + Cookie Bags,,Teacher-led,Cookie trials debrief,,0,0,,0,0
+2026-12-14,Mon,Smoothie + Cookie Bags,,Cook,Cookie production (split shifts),,1,1,,4,4
+2026-12-15,Tue,Smoothie + Cookie Bags,,Cook,Cookie production (split shifts),,1,1,,4,4
+2026-12-16,Wed,Smoothie + Cookie Bags,,Cook,Cookie production and packing (split shifts),,1,1,,4,4
+2026-12-17,Thu,Smoothie + Cookie Bags,,Service,Showcase and delivery (split shifts),Cookie bag showcase and delivery; last day before break,1,1,,4,4
+2026-12-18,Fri,Smoothie + Cookie Bags,,No school,No class (winter break begins),,0,0,,0,0
+2026-12-21,Mon,,,Winter break,MPS winter break Dec 21 to Jan 1,,0,0,,0,0
+2026-12-28,Mon,,,Winter break,MPS winter break Dec 21 to Jan 1,,0,0,,0,0
+2027-01-04,Mon,Breakfast Restaurant,B1,Teacher-led,Launch and Smoothie Stand Showcase: morse classroom teacher leads; no chefs,,0,0,,0,0
+2027-01-05,Tue,Breakfast Restaurant,B1,Plan,"Launch and Smoothie Stand Showcase: business side: costing, pricing, menu, ai tools, team roles",,1,1,,4,4
+2027-01-06,Wed,Breakfast Restaurant,B1,Prep,"Launch and Smoothie Stand Showcase: mise en place: knife work, measuring, doughs and batters, station setup",,1,1,,4,4
+2027-01-07,Thu,Breakfast Restaurant,B1,Cook,"Launch and Smoothie Stand Showcase: cook, plate and critique",Smoothie Stand Showcase; first Breakfast cook day,1,1,Yes,5,5
+2027-01-08,Fri,Breakfast Restaurant,B1,Teacher-led,Launch and Smoothie Stand Showcase: morse classroom teacher leads; no chefs,,0,0,,0,0
+2027-01-11,Mon,Breakfast Restaurant,B2,Teacher-led,Breakfast basics and kitchen safety reset: morse classroom teacher leads; no chefs,,0,0,,0,0
+2027-01-12,Tue,Breakfast Restaurant,B2,Plan,"Breakfast basics and kitchen safety reset: business side: costing, pricing, menu, ai tools, team roles",,1,1,,4,4
+2027-01-13,Wed,Breakfast Restaurant,B2,Prep,"Breakfast basics and kitchen safety reset: mise en place: knife work, measuring, doughs and batters, station setup",,1,1,,4,4
+2027-01-14,Thu,Breakfast Restaurant,B2,Cook,"Breakfast basics and kitchen safety reset: cook, plate and critique",,1,1,,4,4
+2027-01-15,Fri,Breakfast Restaurant,B2,Teacher-led,Breakfast basics and kitchen safety reset: morse classroom teacher leads; no chefs,,0,0,,0,0
+2027-01-18,Mon,Breakfast Restaurant,B3,No school,MLK Day,,0,0,,0,0
+2027-01-19,Tue,Breakfast Restaurant,B3,Plan,"Egg station: business side: costing, pricing, menu, ai tools, team roles",,1,1,,4,4
+2027-01-20,Wed,Breakfast Restaurant,B3,Prep,"Egg station: mise en place: knife work, measuring, doughs and batters, station setup",,1,1,,4,4
+2027-01-21,Thu,Breakfast Restaurant,B3,Cook,"Egg station: cook, plate and critique",,1,1,,4,4
+2027-01-22,Fri,Breakfast Restaurant,B3,No school,Non-instructional day,,0,0,,0,0
+2027-01-25,Mon,Breakfast Restaurant,B4,Teacher-led,Griddle and batters: morse classroom teacher leads; no chefs,,0,0,,0,0
+2027-01-26,Tue,Breakfast Restaurant,B4,Plan,"Griddle and batters: business side: costing, pricing, menu, ai tools, team roles",,1,1,,4,4
+2027-01-27,Wed,Breakfast Restaurant,B4,Prep,"Griddle and batters: mise en place: knife work, measuring, doughs and batters, station setup",,1,1,,4,4
+2027-01-28,Thu,Breakfast Restaurant,B4,Cook,"Griddle and batters: cook, plate and critique",,1,1,,4,4
+2027-01-29,Fri,Breakfast Restaurant,B4,Teacher-led,Griddle and batters: morse classroom teacher leads; no chefs,,0,0,,0,0
+2027-02-01,Mon,Breakfast Restaurant,B5,Teacher-led,Breakfast proteins: morse classroom teacher leads; no chefs,,0,0,,0,0
+2027-02-02,Tue,Breakfast Restaurant,B5,Plan,"Breakfast proteins: business side: costing, pricing, menu, ai tools, team roles",,1,1,,4,4
+2027-02-03,Wed,Breakfast Restaurant,B5,Prep,"Breakfast proteins: mise en place: knife work, measuring, doughs and batters, station setup",,1,1,,4,4
+2027-02-04,Thu,Breakfast Restaurant,B5,Cook,"Breakfast proteins: cook, plate and critique",,1,1,,4,4
+2027-02-05,Fri,Breakfast Restaurant,B5,Teacher-led,Breakfast proteins: morse classroom teacher leads; no chefs,,0,0,,0,0
+2027-02-08,Mon,Breakfast Restaurant,B6,Teacher-led,Fruit and pastry: morse classroom teacher leads; no chefs,,0,0,,0,0
+2027-02-09,Tue,Breakfast Restaurant,B6,Plan,"Fruit and pastry: business side: costing, pricing, menu, ai tools, team roles",,1,1,,4,4
+2027-02-10,Wed,Breakfast Restaurant,B6,Prep,"Fruit and pastry: mise en place: knife work, measuring, doughs and batters, station setup",,1,1,,4,4
+2027-02-11,Thu,Breakfast Restaurant,B6,Cook,"Fruit and pastry: cook, plate and critique",,1,1,,4,4
+2027-02-12,Fri,Breakfast Restaurant,B6,Teacher-led,Fruit and pastry: morse classroom teacher leads; no chefs,,0,0,,0,0
+2027-02-15,Mon,Breakfast Restaurant,B7,Teacher-led,Beverages: morse classroom teacher leads; no chefs,,0,0,,0,0
+2027-02-16,Tue,Breakfast Restaurant,B7,Plan,"Beverages: business side: costing, pricing, menu, ai tools, team roles",,1,1,,4,4
+2027-02-17,Wed,Breakfast Restaurant,B7,Prep,"Beverages: mise en place: knife work, measuring, doughs and batters, station setup",,1,1,,4,4
+2027-02-18,Thu,Breakfast Restaurant,B7,Cook,"Beverages: cook, plate and critique",,1,1,,4,4
+2027-02-19,Fri,Breakfast Restaurant,B7,Teacher-led,Beverages: morse classroom teacher leads; no chefs,,0,0,,0,0
+2027-02-22,Mon,Breakfast Restaurant,B8,No school,Non-instructional day,,0,0,,0,0
+2027-02-23,Tue,Breakfast Restaurant,B8,Plan,"Full menu and costing: business side: costing, pricing, menu, ai tools, team roles",,1,1,,4,4
+2027-02-24,Wed,Breakfast Restaurant,B8,Prep,"Full menu and costing: mise en place: knife work, measuring, doughs and batters, station setup",,1,1,,4,4
+2027-02-25,Thu,Breakfast Restaurant,B8,Cook,"Full menu and costing: cook, plate and critique",,1,1,,4,4
+2027-02-26,Fri,Breakfast Restaurant,B8,Teacher-led,Full menu and costing: morse classroom teacher leads; no chefs,,0,0,,0,0
+2027-03-01,Mon,Breakfast Restaurant,B9,Teacher-led,Dress rehearsal: morse classroom teacher leads; no chefs,,0,0,,0,0
+2027-03-02,Tue,Breakfast Restaurant,B9,Plan,"Dress rehearsal: business side: costing, pricing, menu, ai tools, team roles",,1,1,,4,4
+2027-03-03,Wed,Breakfast Restaurant,B9,Prep,"Dress rehearsal: mise en place: knife work, measuring, doughs and batters, station setup",,1,1,,4,4
+2027-03-04,Thu,Breakfast Restaurant,B9,Cook,"Dress rehearsal: cook, plate and critique",,1,1,,4,4
+2027-03-05,Fri,Breakfast Restaurant,B9,Teacher-led,Dress rehearsal: morse classroom teacher leads; no chefs,,0,0,,0,0
+2027-03-08,Mon,Breakfast Restaurant,B10,Teacher-led,Soft open: morse classroom teacher leads; no chefs,,0,0,,0,0
+2027-03-09,Tue,Breakfast Restaurant,B10,Prep,"Soft open: mise en place: knife work, measuring, doughs and batters, station setup",,1,1,Yes,5,5
+2027-03-10,Wed,Breakfast Restaurant,B10,Cook,"Soft open: cook, plate and critique",Breakfast soft open (Mar 10),1,1,Yes,5,5
+2027-03-11,Thu,Breakfast Restaurant,B10,Plan,"Soft open: business side: costing, pricing, menu, ai tools, team roles",Soft-open debrief,1,1,,4,4
+2027-03-12,Fri,Breakfast Restaurant,B10,Teacher-led,Soft open: morse classroom teacher leads; no chefs,,0,0,,0,0
+2027-03-15,Mon,Breakfast Restaurant,B11,Teacher-led,Restaurant service: morse classroom teacher leads; no chefs,,0,0,,0,0
+2027-03-16,Tue,Breakfast Restaurant,B11,Service,Restaurant service: students run service,Breakfast Restaurant service,1,1,Yes,5,5
+2027-03-17,Wed,Breakfast Restaurant,B11,Service,Restaurant service: students run service,Breakfast Restaurant service,1,1,Yes,5,5
+2027-03-18,Thu,Breakfast Restaurant,B11,Service,Restaurant service: students run service,Breakfast Restaurant service,1,1,Yes,5,5
+2027-03-19,Fri,Breakfast Restaurant,B11,Teacher-led,Restaurant service: morse classroom teacher leads; no chefs,,0,0,,0,0
+2027-03-22,Mon,Breakfast Restaurant,B12,Plan,"Debrief and scorecard: business side: costing, pricing, menu, ai tools, team roles",Breakfast debrief,1,1,,4,4
+2027-03-23,Tue,Breakfast Restaurant,B12,Prep,"Debrief and scorecard: mise en place: knife work, measuring, doughs and batters, station setup",,1,1,,4,4
+2027-03-24,Wed,Breakfast Restaurant,B12,Cook,"Debrief and scorecard: cook, plate and critique",Breakfast Restaurant closes (Mar 24),1,1,,4,4
+2027-03-25,Thu,Breakfast Restaurant,B12,No school,Spring break,,0,0,,0,0
+2027-03-26,Fri,Breakfast Restaurant,B12,No school,Spring break,,0,0,,0,0
+2027-03-29,Mon,,,No school,Spring break,,0,0,,0,0
+2027-03-30,Tue,,,No school,Spring break,,0,0,,0,0
+2027-03-31,Wed,,,No school,Spring break,,0,0,,0,0
+2027-04-01,Thu,,,No school,Spring break,,0,0,,0,0
+2027-04-02,Fri,,,No school,Spring break,,0,0,,0,0
+2027-04-05,Mon,Fiesta Finale,F1,Teacher-led,Fiesta concept and menu: morse classroom teacher leads; no chefs,,0,0,,0,0
+2027-04-06,Tue,Fiesta Finale,F1,Plan,"Fiesta concept and menu: business side: costing, pricing, menu, ai tools, team roles",,1,1,,4,4
+2027-04-07,Wed,Fiesta Finale,F1,Prep,"Fiesta concept and menu: mise en place: knife work, measuring, doughs and batters, station setup",,1,1,,4,4
+2027-04-08,Thu,Fiesta Finale,F1,Cook,"Fiesta concept and menu: cook, plate and critique",First Fiesta cook day,1,1,Yes,5,5
+2027-04-09,Fri,Fiesta Finale,F1,Teacher-led,Fiesta concept and menu: morse classroom teacher leads; no chefs,,0,0,,0,0
+2027-04-12,Mon,Fiesta Finale,F2,Teacher-led,Budget and sourcing: morse classroom teacher leads; no chefs,,0,0,,0,0
+2027-04-13,Tue,Fiesta Finale,F2,Plan,"Budget and sourcing: business side: costing, pricing, menu, ai tools, team roles",,1,1,,4,4
+2027-04-14,Wed,Fiesta Finale,F2,Prep,"Budget and sourcing: mise en place: knife work, measuring, doughs and batters, station setup",,1,1,,4,4
+2027-04-15,Thu,Fiesta Finale,F2,Cook,"Budget and sourcing: cook, plate and critique",,1,1,,4,4
+2027-04-16,Fri,Fiesta Finale,F2,Teacher-led,Budget and sourcing: morse classroom teacher leads; no chefs,,0,0,,0,0
+2027-04-19,Mon,Fiesta Finale,F3,Teacher-led,Salsas and sides: morse classroom teacher leads; no chefs,,0,0,,0,0
+2027-04-20,Tue,Fiesta Finale,F3,Plan,"Salsas and sides: business side: costing, pricing, menu, ai tools, team roles",,1,1,,4,4
+2027-04-21,Wed,Fiesta Finale,F3,Prep,"Salsas and sides: mise en place: knife work, measuring, doughs and batters, station setup",,1,1,,4,4
+2027-04-22,Thu,Fiesta Finale,F3,Cook,"Salsas and sides: cook, plate and critique",,1,1,,4,4
+2027-04-23,Fri,Fiesta Finale,F3,Teacher-led,Salsas and sides: morse classroom teacher leads; no chefs,,0,0,,0,0
+2027-04-26,Mon,Fiesta Finale,F4,Teacher-led,Proteins: morse classroom teacher leads; no chefs,,0,0,,0,0
+2027-04-27,Tue,Fiesta Finale,F4,Plan,"Proteins: business side: costing, pricing, menu, ai tools, team roles",,1,1,,4,4
+2027-04-28,Wed,Fiesta Finale,F4,Prep,"Proteins: mise en place: knife work, measuring, doughs and batters, station setup",,1,1,,4,4
+2027-04-29,Thu,Fiesta Finale,F4,Cook,"Proteins: cook, plate and critique",,1,1,,4,4
+2027-04-30,Fri,Fiesta Finale,F4,No school,Non-instructional day,,0,0,,0,0
+2027-05-03,Mon,Fiesta Finale,F5,Teacher-led,Tortillas: morse classroom teacher leads; no chefs,,0,0,,0,0
+2027-05-04,Tue,Fiesta Finale,F5,Plan,"Tortillas: business side: costing, pricing, menu, ai tools, team roles",,1,1,,4,4
+2027-05-05,Wed,Fiesta Finale,F5,Prep,"Tortillas: mise en place: knife work, measuring, doughs and batters, station setup",,1,1,,4,4
+2027-05-06,Thu,Fiesta Finale,F5,Cook,"Tortillas: cook, plate and critique",,1,1,,4,4
+2027-05-07,Fri,Fiesta Finale,F5,Teacher-led,Tortillas: morse classroom teacher leads; no chefs,,0,0,,0,0
+2027-05-10,Mon,Fiesta Finale,F6,Teacher-led,Desserts: morse classroom teacher leads; no chefs,,0,0,,0,0
+2027-05-11,Tue,Fiesta Finale,F6,Plan,"Desserts: business side: costing, pricing, menu, ai tools, team roles",,1,1,,4,4
+2027-05-12,Wed,Fiesta Finale,F6,Prep,"Desserts: mise en place: knife work, measuring, doughs and batters, station setup",,1,1,,4,4
+2027-05-13,Thu,Fiesta Finale,F6,Cook,"Desserts: cook, plate and critique",,1,1,,4,4
+2027-05-14,Fri,Fiesta Finale,F6,Teacher-led,Desserts: morse classroom teacher leads; no chefs,,0,0,,0,0
+2027-05-17,Mon,Fiesta Finale,F7,Teacher-led,Assembly line: morse classroom teacher leads; no chefs,,0,0,,0,0
+2027-05-18,Tue,Fiesta Finale,F7,Plan,"Assembly line: business side: costing, pricing, menu, ai tools, team roles",,1,1,,4,4
+2027-05-19,Wed,Fiesta Finale,F7,Prep,"Assembly line: mise en place: knife work, measuring, doughs and batters, station setup",,1,1,,4,4
+2027-05-20,Thu,Fiesta Finale,F7,Cook,"Assembly line: cook, plate and critique",,1,1,,4,4
+2027-05-21,Fri,Fiesta Finale,F7,Teacher-led,Assembly line: morse classroom teacher leads; no chefs,,0,0,,0,0
+2027-05-24,Mon,Fiesta Finale,F8,Teacher-led,Dry run: morse classroom teacher leads; no chefs,,0,0,,0,0
+2027-05-25,Tue,Fiesta Finale,F8,Plan,"Dry run: business side: costing, pricing, menu, ai tools, team roles",,1,1,,4,4
+2027-05-26,Wed,Fiesta Finale,F8,Prep,"Dry run: mise en place: knife work, measuring, doughs and batters, station setup",,1,1,Yes,5,5
+2027-05-27,Thu,Fiesta Finale,F8,Cook,"Dry run: cook, plate and critique",Fiesta dry run,1,1,Yes,5,5
+2027-05-28,Fri,Fiesta Finale,F8,Teacher-led,Dry run: morse classroom teacher leads; no chefs,,0,0,,0,0
+2027-05-31,Mon,Fiesta Finale,F9,No school,Memorial Day,,0,0,,0,0
+2027-06-01,Tue,Fiesta Finale,F9,Service,Fiesta service: students run service,Fiesta service,1,1,Yes,5,5
+2027-06-02,Wed,Fiesta Finale,F9,Service,Fiesta service: students run service,Fiesta service,1,1,Yes,5,5
+2027-06-03,Thu,Fiesta Finale,F9,Service,Fiesta service: students run service,Fiesta service,1,1,Yes,5,5
+2027-06-04,Fri,Fiesta Finale,F9,Teacher-led,Fiesta service: morse classroom teacher leads; no chefs,,0,0,,0,0
+2027-06-07,Mon,Fiesta Finale,F10,Teacher-led,Program close and post-survey: morse classroom teacher leads; no chefs,,0,0,,0,0
+2027-06-08,Tue,Fiesta Finale,F10,Plan,"Program close and post-survey: business side: costing, pricing, menu, ai tools, team roles",,1,1,,4,4
+2027-06-09,Wed,Fiesta Finale,F10,Prep,"Program close and post-survey: mise en place: knife work, measuring, doughs and batters, station setup",,1,1,,4,4
+2027-06-10,Thu,Fiesta Finale,F10,Cook,"Program close and post-survey: cook, plate and critique",Final cook day,1,1,,4,4
+2027-06-11,Fri,Fiesta Finale,F10,Teacher-led,Program close and post-survey: morse classroom teacher leads; no chefs,Post-program survey; program ends,0,0,,0,0

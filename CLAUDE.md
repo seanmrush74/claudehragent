@@ -98,7 +98,13 @@ is run in Square by Wednesday, and payday is Friday unless noted.
 - Emailed times are entered into Square by Sean. Claude never writes timecards without
   approval.
 
-### Morse Ops Hub (source of truth for the schedule)
+### Chef schedule: schedule/chef_schedule.csv (SOURCE OF TRUTH)
+- Exported from the budget spreadsheet's Daily Schedule tab. Every scheduled notification
+  decides who's working, and for how many hours, from this file (Sean, Dec 8).
+- From January: both chefs Tue/Wed/Thu at 4 hours (5 on milestone days), 12–15 hours a week.
+- The file has no shift start times, so emails give hours ("scheduled for 4 hours"), not times.
+
+### Morse Ops Hub (lesson details; no longer the schedule source)
 - Claude artifact "Morse Ops Hub". It holds the lessons (date and which chefs are on),
   each chef's monthly availability (off/partial), and the planned shift times.
 - The Hub's Hours tab already flags shifts that are "Missing in Square".
