@@ -98,7 +98,7 @@ is run in Square by Wednesday, and payday is Friday unless noted.
 - Emailed times are entered into Square by Sean. Claude never writes timecards without
   approval.
 
-### Chef schedule: schedule/chef_schedule.csv (SOURCE OF TRUTH)
+### Chef schedule: schedule/chef_schedule.csv (planned days and hours; Hub availability overrides)
 - Exported from the budget spreadsheet's Daily Schedule tab. Every scheduled notification
   decides who's working, and for how many hours, from this file (Sean, Dec 8).
 - From January: both chefs Tue/Wed/Thu at 4 hours (5 on milestone days), 12–15 hours a week.
@@ -108,8 +108,11 @@ is run in Square by Wednesday, and payday is Friday unless noted.
 - Monthly availability per chef (avail/partial/off), planned shift times, hours logged in
   the Hub (`src` "square" = copied from Square; "entered" = typed in, not yet in Square),
   and weekly "I agree to these shifts" confirmations.
-- A chef is notified only when the spreadsheet says on AND the Hub doesn't say "off".
-  Conflicts go to Sean, not to the chefs.
+- **Chef availability in the Hub is the TOP guidance** (Sean, Dec 8). A chef is treated as
+  working only when the spreadsheet says on AND the Hub doesn't say "off". Hub "off" always
+  wins, and that day is silently dropped: no reminders and no hours counted. "partial" =
+  half the planned hours. No Hub entry = follow the spreadsheet.
+- Class days where no chef is available are reported to Sean as coverage gaps.
 - Jan 2027 conflicts found Dec 8: the Hub marks both chefs off on Jan 7 (5-hour cook day),
   Jan 13 and Jan 19, and Coleman off Jan 28, but the spreadsheet has them on. The Hub's
   January availability was entered Dec 7, before the Dec 8 budget rhythm (Tue/Wed/Thu).
