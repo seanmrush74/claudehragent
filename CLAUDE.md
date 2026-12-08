@@ -76,6 +76,18 @@ is run in Square by Wednesday, and payday is Friday unless noted.
   class day in the period, with each chef's Square hours, missing shifts and open timecards.
   It also lists any times chefs emailed in, so Sean can enter them in Square.
 
+### Hour limits (from the Year Two two-chef budget, Dec 8)
+- Standard chef day: 4 hours. Max 5 hours, only on milestone cook days approved in advance.
+- From January: 3 days a week per chef (Tue plan, Wed prep, Thu cook), so 12 hours standard.
+- **Maximum week: 15 hours per chef** (the cap in the offer letters).
+- Weekly alert cap = the lower of the Hub's planned hours and 15.
+- December in the budget: Dec 4, 7, 8 and 10 at 6.5 hours each for both chefs, plus a 1-hour
+  Sunday training for Esmy on Dec 6. Dec 14–17: 4 hours a day (16/week, over the 15 cap).
+- Budget file: Morse_YearTwo_Budget_3-2_Two-Chef_Revision.xlsx (uploaded Dec 8). Pay rates
+  live there and in Square; don't copy them into this public repo.
+- Weekly hours alert: 4:12pm CT weekdays (auto-sends to the chef, CC Sean).
+- Shift confirmation reminder: Fri 9:58am CT for next week (auto-sends to the chef, CC Sean).
+
 ### Clock-in policy
 - Chefs clock in and out in the Square Team app.
 - **If they can't get into the app, they email their clock-in and clock-out times** (Central)
