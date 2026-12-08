@@ -104,7 +104,17 @@ is run in Square by Wednesday, and payday is Friday unless noted.
 - From January: both chefs Tue/Wed/Thu at 4 hours (5 on milestone days), 12–15 hours a week.
 - The file has no shift start times, so emails give hours ("scheduled for 4 hours"), not times.
 
-### Morse Ops Hub (lesson details; no longer the schedule source)
+### Morse Ops Hub "Hours" tab (second source, read alongside the spreadsheet)
+- Monthly availability per chef (avail/partial/off), planned shift times, hours logged in
+  the Hub (`src` "square" = copied from Square; "entered" = typed in, not yet in Square),
+  and weekly "I agree to these shifts" confirmations.
+- A chef is notified only when the spreadsheet says on AND the Hub doesn't say "off".
+  Conflicts go to Sean, not to the chefs.
+- Jan 2027 conflicts found Dec 8: the Hub marks both chefs off on Jan 7 (5-hour cook day),
+  Jan 13 and Jan 19, and Coleman off Jan 28, but the spreadsheet has them on. The Hub's
+  January availability was entered Dec 7, before the Dec 8 budget rhythm (Tue/Wed/Thu).
+
+### Morse Ops Hub (lesson details)
 - Claude artifact "Morse Ops Hub". It holds the lessons (date and which chefs are on),
   each chef's monthly availability (off/partial), and the planned shift times.
 - The Hub's Hours tab already flags shifts that are "Missing in Square".
