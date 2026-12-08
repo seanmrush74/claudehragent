@@ -74,6 +74,14 @@ is run in Square by Wednesday, and payday is Friday unless noted.
   chef with no clock-in. The email gives the current period's cutoff.
 - **Morse payroll cutoff audit**: 9:36am CT on each cutoff day. Emails Sean only: every
   class day in the period, with each chef's Square hours, missing shifts and open timecards.
+  It also lists any times chefs emailed in, so Sean can enter them in Square.
+
+### Clock-in policy
+- Chefs clock in and out in the Square Team app.
+- **If they can't get into the app, they email their clock-in and clock-out times** (Central)
+  to sean@culinovainstitute.com, usually as a reply to the reminder.
+- Emailed times are entered into Square by Sean. Claude never writes timecards without
+  approval.
 
 ### Morse Ops Hub (source of truth for the schedule)
 - Claude artifact "Morse Ops Hub". It holds the lessons (date and which chefs are on),
