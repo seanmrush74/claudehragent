@@ -80,6 +80,9 @@ is run in Square by Wednesday, and payday is Friday unless noted.
 - Standard chef day: 4 hours. Max 5 hours, only on milestone cook days approved in advance.
 - From January: 3 days a week per chef (Tue plan, Wed prep, Thu cook), so 12 hours standard.
 - **Maximum week: 15 hours per chef** (the cap in the offer letters).
+- **December 2026 is exempt** (Sean, Dec 8: "December is a wash"). Hour caps and shift
+  confirmations start the week of **Jan 4, 2027**. Clock-in reminders and the cutoff audit
+  still run in December.
 - Weekly alert cap = the lower of the Hub's planned hours and 15.
 - December in the budget: Dec 4, 7, 8 and 10 at 6.5 hours each for both chefs, plus a 1-hour
   Sunday training for Esmy on Dec 6. Dec 14–17: 4 hours a day (16/week, over the 15 cap).
