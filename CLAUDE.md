@@ -75,6 +75,10 @@ is run in Square by Wednesday, and payday is Friday unless noted.
 - **Morse payroll cutoff audit**: 9:36am CT on each cutoff day. Emails Sean only: every
   class day in the period, with each chef's Square hours, missing shifts and open timecards.
   It also lists any times chefs emailed in, so Sean can enter them in Square.
+- **Morse hours verification drafts**: Saturdays at 9:44am CT, acting only on the weekend
+  before a cutoff. Drafts one email per chef (CC Sean) listing their Square hours for the
+  period, missing days and flagged days, with replies due the day before cutoff at 5pm CT.
+  **Drafts only: Sean approves before anything is sent** (Sean, Dec 12).
 
 ### Hour limits (from the Year Two two-chef budget, Dec 8)
 - Standard chef day: 4 hours. Max 5 hours, only on milestone cook days approved in advance.
